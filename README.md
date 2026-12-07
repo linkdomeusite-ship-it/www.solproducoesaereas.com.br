@@ -240,6 +240,8 @@ Na revisão final da v2 também foram corrigidos: nomes do mapa que se sobrepunh
 
 **v2.2**: 10 fotos novas na grade "Mais registros" (seção Trabalhos), que abrem na galeria ampliada; zoom de 100% a 300% na galeria (botões − e +, régua, rodinha do mouse, pinça com dois dedos, teclas + e −, ou clique/toque na foto).
 
+**v2.4**: 11 fotos inéditas (10 novas na galeria e na grade "Mais registros", e a foto "Edifício branco com detalhes laranja", que trocou a duplicata "Edifício e quarteirões") e 8 fotos substituídas pelas versões novas, de mesma cena e maior resolução. Fotos repetidas no envio não foram publicadas.
+
 **v2.3**: proteção das fotos: bloqueia o "Salvar imagem" do botão direito e do toque longo no celular, e o arrastar das fotos (fim do `js/script.js` e do `css/style.css`). Dificulta a cópia, mas nenhum site consegue impedir print da tela nem quem baixa pelas ferramentas do navegador.
 
 **v1**: primeira versão com todas as seções, identidade visual (preto, dourado e laranja do logo; fontes Italiana e Jost) e o conceito "o site percorre o caminho do sol".
