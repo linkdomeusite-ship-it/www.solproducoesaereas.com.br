@@ -891,6 +891,8 @@ textarea.campo { min-height: 108px; resize: vertical; }
   /* reserva o canto inferior direito, onde ficam os botões flutuantes */
   padding-right: 4.5rem;
 }
+.rodape__base { align-items: baseline; }
+.rodape__assinatura { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
 @media (min-width: 576px) { .rodape__base { padding-right: max(0px, calc(70px - (100vw - var(--conteiner)) / 2)); } }
 
 /* =========================================================
